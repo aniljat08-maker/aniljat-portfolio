@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anil Jat, Website Designer in Rajkot</title>
+<meta name="claude:search" content="Portfolio website of Anil Jat, a website designer in Rajkot. Visitors see website types for local businesses, demo projects, price plans and contact him on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#14213d;--mute:#53607a;--line:#d9dfeb;--sun:#f2a900;--teal:#0e7c66;box-sizing:border-box;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1628;--card:#18223a;--ink:#edf1fa;--mute:#a9b4cc;--line:#2c3855;--teal:#3cc4a6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1628;--card:#18223a;--ink:#edf1fa;--mute:#a9b4cc;--line:#2c3855;--teal:#3cc4a6;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.3rem,6vw,4rem);margin-bottom:18px}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:24px}
+.wrap{max-width:1060px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-top:18px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;margin-left:16px}
+nav b{font:800 1.3rem 'Bricolage Grotesque',sans-serif}
+section{padding:56px 0 8px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px;align-items:center}
+p{color:var(--mute);max-width:60ch}
+.btn{display:inline-block;background:var(--sun);color:#14213d;padding:12px 22px;border-radius:8px;font-weight:600;text-decoration:none;margin:22px 10px 0 0;border:2px solid var(--sun)}
+.btn.o{background:none;color:var(--ink);border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chips button{font:600 15px Figtree,sans-serif;padding:7px 14px;border-radius:30px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.phone{background:var(--card);border:8px solid var(--ink);border-radius:30px;overflow:hidden;max-width:330px;margin:auto}
+.sign{background:var(--c);color:#fff;padding:34px 20px;text-align:center}
+.sign h3{font-size:1.8rem}
+.phone ul{list-style:none;padding:6px 20px}
+.phone li{padding:12px 0;border-bottom:1px solid var(--line)}
+.phone span{display:block;margin:12px 20px 20px;padding:11px;text-align:center;border-radius:8px;background:var(--c);color:#fff;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin-bottom:8px}
+.card a{color:var(--teal);font-weight:600;display:inline-block;margin-top:12px}
+.price{font:800 2rem 'Bricolage Grotesque',sans-serif;color:var(--teal)}
+ol{padding-left:20px;max-width:60ch}
+ol li{margin-bottom:10px}
+.contact{background:#14213d;color:#fff;border-radius:16px;padding:36px 24px;margin:56px 0 30px}
+.contact p{color:#d5dcec}
+.contact a{color:#fff;overflow-wrap:anywhere}
+.contact .btn{color:#14213d}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header nav{padding-top:12px;padding-bottom:12px}
+nav .logo{margin:0;display:flex;align-items:center;gap:10px}
+.logo i{font:800 15px 'Bricolage Grotesque',sans-serif;background:var(--sun);color:#14213d;border-radius:10px;padding:5px 9px}
+.banner{margin-top:24px;border-radius:24px;min-height:420px;display:flex;align-items:flex-end;padding:clamp(22px,5vw,52px);color:#fff;background:linear-gradient(90deg,#0b1430ee,#0b143055),url("https://images.pexels.com/photos/1581554/pexels-photo-1581554.jpeg?auto=compress&cs=tinysrgb&w=1400") center/cover,#14213d}
+.banner p{color:#e4e9f5}.banner .btn.o{color:#fff;border-color:#fff}
+.pic{height:180px;margin:-22px -22px 18px;border-radius:12px 12px 0 0;background-size:cover;background-position:center}
+.card{transition:transform .2s}.card:hover{transform:translateY(-4px)}
+footer{background:#14213d;color:#d5dcec;margin-top:40px;padding:40px 0 24px}
+footer .grid h3{color:#fff;margin-bottom:8px}footer a{color:#d5dcec;display:block;overflow-wrap:anywhere}
+footer small{display:block;margin-top:28px}
+header nav{padding-top:22px;padding-bottom:22px;gap:14px;line-height:1.4}
+header nav .logo{font-size:1.55rem;gap:14px;white-space:nowrap}
+header .logo i{font-size:18px;padding:9px 12px;line-height:1.2}
+header nav a{display:inline-block;padding:6px 0;margin-left:22px}
+header nav div a:first-child{margin-left:0}
+section,.contact{scroll-margin-top:100px}
+@media (max-width:640px){
+.wrap{padding:0 16px}
+header nav{flex-direction:column;padding-top:14px;padding-bottom:10px;gap:6px}
+header nav div{display:flex;width:100%;justify-content:space-between}
+header nav a{margin:0;padding:8px 2px;font-size:15px}
+section,.contact{scroll-margin-top:130px}
+section{padding-top:40px}
+.banner{min-height:0;padding:36px 20px;border-radius:18px}
+.btn{display:block;text-align:center;margin:14px 0 0}
+.chips button{padding:10px 14px}
+.phone{width:100%}
+.contact{padding:28px 18px}
+}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><b class="logo"><i>AJ</i>Anil Jat</b><div><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div></nav></header>
+<div class="wrap">
+
+<div class="banner"><div>
+<h1>Your business deserves its own website</h1>
+<p>I’m Anil Jat, a website designer from Rajkot. I build mobile-friendly websites that help local customers find you, trust you and contact you.</p>
+<a class="btn" data-wa>Message me on WhatsApp</a><a class="btn o" href="#work">See demo websites</a>
+</div></div>
+<section class="hero" id="services">
+<div><h2>A website made for your kind of business</h2><p>Pick your business to preview what your customers will see.</p><div class="chips" id="chips" style="margin-top:18px"></div></div>
+<div class="phone" id="phone" aria-live="polite"></div>
+</section>
+<section id="work"><h2>Demo projects</h2><div class="grid" id="demos"></div></section>
+
+<section><h2>How we’ll work</h2>
+<ol>
+<li>We talk about your business, on call or in person.</li>
+<li>I show you a demo design.</li>
+<li>You suggest changes and I add your photos, services and details.</li>
+<li>Your website goes live and you share the link with customers.</li>
+</ol></section>
+
+<section id="pricing"><h2>Pricing</h2><div class="grid" id="plans"></div></section>
+
+<div class="contact" id="contact">
+<h2>Let’s build your website</h2>
+<p>Tell me your business name and what you need.</p>
+<p>Phone: <a href="tel:+919173307307">+91 91733 07307</a><br>Email: <a href="mailto:jatanil7307@gmail.com">jatanil7307@gmail.com</a><br>Rajkot, Gujarat</p>
+<a class="btn" data-wa>Message me on WhatsApp</a>
+</div>
+</div>
+<footer><div class="wrap"><div class="grid">
+<div><h3>Anil Jat</h3>Websites for restaurants, clinics, salons, real estate and other local businesses.</div>
+<div><h3>Explore</h3><a href="#services">Services</a><a href="#work">Demo projects</a><a href="#pricing">Pricing</a></div>
+<div><h3>Contact</h3><a href="tel:+919173307307">+91 91733 07307</a><a href="mailto:jatanil7307@gmail.com">jatanil7307@gmail.com</a>Rajkot, Gujarat</div>
+</div><small>© 2026 Anil Jat. Photos from Pexels.</small></div></footer>
+<script>
+// Edit your data here
+const WA="919173307307";
+const types=[
+["Restaurant","#a8432a",["Menu with prices","Table booking","Order on WhatsApp"],"Book a table"],
+["Hospital / Clinic","#0e7c66",["Doctors and timings","Treatments offered","Appointment request"],"Book appointment"],
+["Salon","#8a3b78",["Service price list","Photo gallery","Slot booking"],"Book a slot"],
+["Real estate","#1f4e8c",["Property listings","Photos and location","Site visit request"],"Schedule a visit"],
+["Other business","#5b5f2a",["Products or services","Photos and reviews","Map and contact"],"Contact us"]];
+const demos=[
+["Spice Villa","Restaurant demo with menu, table booking and ordering.","https://spice-villa-demo1.vercel.app","https://images.pexels.com/photos/276681/pexels-photo-276681.jpeg?auto=compress&cs=tinysrgb&w=900"],
+["LifeCare Clinic","Medical clinic demo with a light 3D design.","https://aniljat08-maker-clinic.vercel.app","https://images.pexels.com/photos/263201/pexels-photo-263201.jpeg?auto=compress&cs=tinysrgb&w=900"],
+["Prime Estates","Real estate demo with property listings and booking.","https://real-eastate-theta.vercel.app","https://images.pexels.com/photos/7031410/pexels-photo-7031410.jpeg?auto=compress&cs=tinysrgb&w=900"],
+["Rajnandani International","Loading vehicle booking and delivery website.","https://rajnandani-tan.vercel.app",""]];
+const plans=[
+["Basic","₹4,999",["Single-page website","Mobile friendly","WhatsApp and call buttons"]],
+["Business","₹9,999",["Multiple sections or pages","Photo gallery and map","Enquiry form"]],
+["Premium 3D","₹19,999",["3D animated design","Booking or catalogue features","Custom look for your brand"]]];
+
+const link=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const $=id=>document.getElementById(id);
+const pics=['https://images.pexels.com/photos/276681/pexels-photo-276681.jpeg?auto=compress&cs=tinysrgb&w=900', 'https://images.pexels.com/photos/263201/pexels-photo-263201.jpeg?auto=compress&cs=tinysrgb&w=900', 'https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=900', 'https://images.pexels.com/photos/7031410/pexels-photo-7031410.jpeg?auto=compress&cs=tinysrgb&w=900', 'https://images.pexels.com/photos/1581554/pexels-photo-1581554.jpeg?auto=compress&cs=tinysrgb&w=1400'];
+function show(i){
+const [n,c,items,cta]=types[i];
+$("phone").style.setProperty("--c",c);
+$("phone").innerHTML=`<div class="sign" style="background:linear-gradient(#0006,#0008),url('${pics[i]}') center/cover,var(--c)"><h3>Your ${n==="Other business"?"Business":n}</h3>Rajkot</div><ul>${items.map(x=>`<li>${x}</li>`).join("")}</ul><span>${cta}</span>`;
+[...$("chips").children].forEach((b,k)=>b.setAttribute("aria-pressed",k===i));
+}
+types.forEach((t,i)=>{const b=document.createElement("button");b.textContent=t[0];b.onclick=()=>show(i);$("chips").append(b)});
+show(0);
+$("demos").innerHTML=demos.map(([n,d,u,img])=>`<div class="card"><div class="pic" style="background-image:url('${img}'),linear-gradient(135deg,#0e7c66,#14213d)"></div><h3>${n}</h3><p>${d}</p><a target="_blank" rel="noopener" href="${u||link("Hi Anil, please show me the "+n+" demo.")}">${u?"Open demo":"Ask for this demo"}</a></div>`).join("");
+$("plans").innerHTML=plans.map(([n,p,f])=>`<div class="card"><h3>${n}</h3><div class="price">${p}</div>${f.map(x=>`<p>${x}</p>`).join("")}<a target="_blank" rel="noopener" href="${link("Hi Anil, I am interested in the "+n+" plan.")}">Choose ${n}</a></div>`).join("");
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=link("Hi Anil, I want a website for my business.");a.target="_blank";a.rel="noopener"});
+</script>
+</body>
+</html>
